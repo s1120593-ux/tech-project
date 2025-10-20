@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>我的個人首頁</title>
+  <style>
+    /* Reset & base */
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+    }
+    body {
+      font-family: 'Noto Sans TC', sans-serif;
+      background: linear-gradient(135deg, #fceabb, #f8b500);
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+    .container {
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+      max-width: 400px;
+      width: 100%;
+      padding: 30px;
+      text-align: center;
+      animation: fadeIn 1.5s ease forwards;
+    }
+    h1 {
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #d94f70;
+    }
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+      color: #666;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    a {
+      text-decoration: none;
+      font-weight: 600;
+      padding: 12px 0;
+      border-radius: 30px;
+      background: #d94f70;
+      color: #fff;
+      box-shadow: 0 4px 8px rgba(217,79,112,0.4);
+      transition: background 0.3s ease, transform 0.3s ease;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 1.1rem;
+    }
+    a:hover {
+      background: #f56e8e;
+      transform: scale(1.05);
+    }
+    /* 小圖標 */
+    a .icon {
+      margin-right: 8px;
+      font-size: 1.3rem;
+    }
+
+    /* 動態底部文字閃爍 */
+    .footer-text {
+      margin-top: 25px;
+      font-size: 0.9rem;
+      color: #d94f70;
+      animation: pulse 2s infinite;
+    }
+
+    /* RWD */
+    @media (max-width: 480px) {
+      .container {
+        padding: 20px;
+        max-width: 100%;
+      }
+      a {
+        font-size: 1rem;
+      }
+    }
+
+    /* 動畫 */
+    @keyframes fadeIn {
+      0% {opacity: 0; transform: translateY(20px);}
+      100% {opacity: 1; transform: translateY(0);}
+    }
+    @keyframes pulse {
+      0%, 100% {opacity: 1;}
+      50% {opacity: 0.5;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>你好，我是 CML 高三學生</h1>
+    <p>熱愛美妝與時尚衣著，歡迎追蹤我的社群！</p>
+    <div class="links">
+      <a href="https://github.com/你的帳號" target="_blank" rel="noopener noreferrer">
+        <span class="icon">🐙</span> GitHub
+      </a>
+      <a href="mailto:你的Email@example.com" target="_blank" rel="noopener noreferrer">
+        <span class="icon">✉️</span> Email
+      </a>
+      <a href="https://www.linkedin.com/in/你的linkedin" target="_blank" rel="noopener noreferrer">
+        <span class="icon">🔗</span> LinkedIn
+      </a>
+      <a href="https://instagram.com/你的IG" target="_blank" rel="noopener noreferrer">
+        <span class="icon">📸</span> Instagram
+      </a>
+    </div>
+    <div class="footer-text">感謝你的到訪 💖</div>
+  </div>
+</body>
+</html>
